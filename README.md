@@ -1,3 +1,7 @@
+<img src="docs/wifi-banner.svg" width="100%" alt="Two ESP32 boards send Wi-Fi across a dark room while a person walks in, stands still, then moves, and the signal bars react" />
+
+*The room goes empty, then someone stands still, then walks, and the signal answers.*
+
 # WiFi Object Sensing: Human Presence & Motion Detection with ESP32 CSI
 
 Detect whether a room is **empty**, has a person **standing still**, or has a person **moving**, using Wi-Fi Channel State Information (CSI) from two ESP32 boards. No router is needed.
@@ -126,4 +130,3 @@ Motion energy alone cannot separate STANDING from EMPTY. The spectrum shift can 
 ## License
 
 This project is licensed under the MIT License - see [LICENSE](LICENSE).
-
